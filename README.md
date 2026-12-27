@@ -77,34 +77,23 @@ An ensemble learning approach for fine-grained image classification.
 
 ---
 
-## 🛠️ Technical Skills
 
-**Programming Languages**
+## 🛠️ Tech Stack
 
-C++, Python, Java, SQL
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,react,ts,fastapi,spring,mysql,git,github,docker,linux" />
+</p>
 
-**Frontend Development**
+## 📊 GitHub Statistics
 
-React.js, HTML, CSS
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tejashwini1385&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejashwini1385&layout=compact&theme=tokyonight" height="165" />
+</p>
 
-**Backend Development**
-
-FastAPI, REST APIs, Spring Boot
-
-**Databases**
-
-SQL, Database Management Systems
-
-**Developer Tools**
-
-Git, GitHub, Docker, VS Code, Jenkins
-
-**Core Computer Science**
-
-Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
-
----
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Tejashwini1385&theme=tokyonight" />
+</p>
 ## 🎓 Education
 
 **KLE Technological University, Hubli**
