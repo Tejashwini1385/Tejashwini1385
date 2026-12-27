@@ -1,23 +1,12 @@
 
-## 🛠️ Tech Stack
+
+<h1 align="center">Hi 👋, I'm Tejashwini Godyal</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,react,ts,fastapi,spring,mysql,git,github,docker,linux" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=400&duration=1500&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer+%7C+Software+Engineer" alt="Typing SVG" />
 </p>
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tejashwini1385&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejashwini1385&layout=compact&theme=tokyonight" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Tejashwini1385&theme=tokyonight" />
-</p>
-# Hi, I'm Tejashwini Godyal 
-
-### Python Full Stack Developer | Software Engineer | CSE Graduate
 
 Computer Science Engineering graduate interested in building practical software solutions, developing backend services, and creating user-friendly web applications.
 
