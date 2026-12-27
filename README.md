@@ -1,4 +1,4 @@
-# Hi, I'm Tejashwini Godyal 👋
+# Hi, I'm Tejashwini Godyal 
 
 ### Python Full Stack Developer | Software Engineer | CSE Graduate
 
