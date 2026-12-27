@@ -1,3 +1,20 @@
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,react,ts,fastapi,spring,mysql,git,github,docker,linux" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tejashwini1385&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejashwini1385&layout=compact&theme=tokyonight" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Tejashwini1385&theme=tokyonight" />
+</p>
 # Hi, I'm Tejashwini Godyal 
 
 ### Python Full Stack Developer | Software Engineer | CSE Graduate
